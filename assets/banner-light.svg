@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-labelledby="banner-title banner-desc">
+  <title id="banner-title">Rio Lestyo, GIS and Geospatial Specialist</title>
+  <desc id="banner-desc">Topographic contour header banner for Rio Lestyo's GitHub profile.</desc>
+  <defs>
+    <clipPath id="banner-clip">
+      <rect x="1" y="1" width="1198" height="318" rx="12" />
+    </clipPath>
+  </defs>
+
+  <!-- Base container -->
+  <rect x="1" y="1" width="1198" height="318" rx="12" fill="#F6F8F7" stroke="#D8E2DC" stroke-width="1" />
+
+  <!-- Topographic contour artwork (right side) -->
+  <g clip-path="url(#banner-clip)">
+    <g fill="none" stroke="#C8D5CE" stroke-width="1.25">
+      <path d="M 730 330 C 745 250, 795 190, 865 135 C 930 85, 1020 35, 1130 15 C 1170 8, 1200 20, 1220 40" />
+      <path d="M 775 330 C 790 255, 835 195, 900 145 C 960 98, 1045 55, 1140 48 C 1185 45, 1210 68, 1220 105" />
+      <path d="M 825 330 C 838 265, 875 208, 932 162 C 990 116, 1070 82, 1145 84 C 1192 85, 1215 118, 1215 168" />
+      <path d="M 875 328 C 886 270, 918 220, 968 180 C 1022 138, 1095 112, 1148 122 C 1188 130, 1204 170, 1182 222 C 1164 265, 1120 302, 1075 328" />
+      <path d="M 948 258 C 932 225, 955 182, 998 158 C 1045 132, 1105 136, 1128 166 C 1148 194, 1132 240, 1092 266 C 1048 295, 968 294, 948 258 Z" />
+      <path d="M 982 242 C 972 218, 990 188, 1020 174 C 1052 158, 1090 164, 1102 186 C 1114 208, 1098 238, 1070 252 C 1038 268, 992 266, 982 242 Z" />
+      <path d="M 1018 224 C 1014 210, 1026 194, 1044 188 C 1062 182, 1078 188, 1080 202 C 1082 216, 1068 230, 1050 234 C 1032 238, 1022 234, 1018 224 Z" />
+    </g>
+
+    <!-- Single index contour in forest green accent -->
+    <path d="M 915 276 C 895 232, 922 178, 976 146 C 1034 112, 1114 114, 1146 152 C 1176 188, 1156 250, 1106 286 C 1052 324, 938 322, 915 276 Z" fill="none" stroke="#2D6A4F" stroke-width="2" opacity="0.85" />
+
+    <!-- Elevation label on index contour -->
+    <rect x="954" y="136" width="46" height="18" rx="3" fill="#F6F8F7" />
+    <text x="977" y="149" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="600" fill="#2D6A4F">450m</text>
+
+    <!-- Minimal cartographic scale tick in bottom-right -->
+    <g transform="translate(1060, 286)">
+      <line x1="0" y1="0" x2="80" y2="0" stroke="#2D6A4F" stroke-width="2" />
+      <line x1="0" y1="-4" x2="0" y2="4" stroke="#2D6A4F" stroke-width="1.5" />
+      <line x1="40" y1="-3" x2="40" y2="3" stroke="#2D6A4F" stroke-width="1.25" />
+      <line x1="80" y1="-4" x2="80" y2="4" stroke="#2D6A4F" stroke-width="1.5" />
+      <text x="0" y="15" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#475569">0</text>
+      <text x="80" y="15" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#475569">10 km</text>
+    </g>
+  </g>
+
+  <!-- Left-side typography -->
+  <text x="64" y="86" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" letter-spacing="1.2" fill="#475569">EPSG:4326 · WGS 84</text>
+  <text x="64" y="152" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="48" font-weight="700" fill="#0F172A">Rio Lestyo</text>
+  <text x="64" y="194" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" font-weight="600" fill="#2D6A4F">GIS &amp; Geospatial Specialist</text>
+  <rect x="64" y="216" width="48" height="3" rx="1.5" fill="#2D6A4F" />
+  <text x="64" y="248" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="400" fill="#334155">Spatial Analysis, Cartography, and Python Mapping Automation</text>
+</svg>
