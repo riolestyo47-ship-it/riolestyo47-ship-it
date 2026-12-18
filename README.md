@@ -1,7 +1,7 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="./assets/banner-light.svg">
-  <img alt="Rio Lestyo, GIS and Geospatial Specialist" src="./assets/banner-light.svg" width="1200" height="320">
+  <img alt="Rio Lestyo, GIS and Geospatial Specialist" src="./assets/banner-light.svg" width="100%">
 </picture>
 
 I work with spatial data to build clear maps, run repeatable geoprocessing workflows, and answer location-based questions. Most of my day-to-day work combines desktop GIS, Python scripting, and spatial databases.
@@ -40,25 +40,10 @@ I work with spatial data to build clear maps, run repeatable geoprocessing workf
 ![Git](https://img.shields.io/badge/Git-1E293B?style=flat-square&logo=git&logoColor=52B788)
 ![GitHub](https://img.shields.io/badge/GitHub-1E293B?style=flat-square&logo=github&logoColor=F8FAFC)
 
-## Selected Projects
-
-<!-- Replace the placeholder rows below with your public GIS repositories -->
-| Project | Focus | Tools | Repository |
-| :--- | :--- | :--- | :--- |
-| [Project Name 1] | [Add short scope] | [Tools used] | [Add repository link] |
-| [Project Name 2] | [Add short scope] | [Tools used] | [Add repository link] |
-| [Project Name 3] | [Add short scope] | [Tools used] | [Add repository link] |
-
 ## GitHub Activity
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=riolestyo47-ship-it&show_icons=true&title_color=74C69D&icon_color=52B788&text_color=CBD5E1&bg_color=00000000&hide_border=true">
   <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=riolestyo47-ship-it&show_icons=true&title_color=2D6A4F&icon_color=2D6A4F&text_color=334155&bg_color=00000000&hide_border=true">
-  <img alt="GitHub activity statistics for riolestyo47-ship-it" src="https://github-readme-stats.vercel.app/api?username=riolestyo47-ship-it&show_icons=true&title_color=2D6A4F&icon_color=2D6A4F&text_color=334155&bg_color=00000000&hide_border=true" width="467" height="195">
+  <img alt="GitHub activity statistics for riolestyo47-ship-it" src="https://github-readme-stats.vercel.app/api?username=riolestyo47-ship-it&show_icons=true&title_color=2D6A4F&icon_color=2D6A4F&text_color=334155&bg_color=00000000&hide_border=true" width="467">
 </picture>
-
-## Contact
-
-- LinkedIn: [Add LinkedIn URL]
-- Portfolio: [Add Portfolio URL]
-- Email: [Add Email Address]
